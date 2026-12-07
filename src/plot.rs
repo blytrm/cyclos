@@ -108,7 +108,7 @@ fn render(rows: &[PlotRow], size: (f64, f64), title: &str, subtitle: &str, xlabe
     s.push_str("<rect width=\"100%\" height=\"100%\" fill=\"white\"/>\n");
 
     // title block
-    let title_size = 11.5_f64.min((w - 12.0) / (title.chars().count() as f64 * 0.47));
+    let title_size = 10.0_f64.min((w - 12.0) / (title.chars().count() as f64 * 0.47));
     s.push_str(&text(
         w / 2.0,
         17.0,
@@ -220,9 +220,9 @@ fn annotation(row: &PlotRow, ox: f64, y0: f64, ax: &Axes, fig_w: f64) -> String 
     let tw = text_width(&label, 8.0) + if bold { 4.0 } else { 0.0 };
     let y = y0 - 9.0;
     if ox + 4.0 + tw > fig_w - 4.0 && ox - 4.0 - tw > ax.left {
-        text(ox - 4.0, y, 8.0, "end", &row.colour, bold, &label)
+        text(ox - 4.0, y, 8.0, "end", "#000000", bold, &label)
     } else {
-        text(ox + 4.0, y, 8.0, "start", &row.colour, bold, &label)
+        text(ox + 4.0, y, 8.0, "start", "#000000", bold, &label)
     }
 }
 
