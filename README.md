@@ -118,8 +118,6 @@ p = (#{F_t >= F_obs} + 1) / (N + 1)       (p_less is the mirror image)
 
 ## Citing and related work
 
-If you use cyclic permutation for genomic overlap, these are the papers to read and cite:
-
 - Cabrera CP, et al. (2012) Uncovering networks from genome-wide association studies via circular genomic permutation. *G3* 2:1067-1075. [doi:10.1534/g3.112.002618](https://doi.org/10.1534/g3.112.002618)
 - Gel B, et al. (2016) regioneR: an R/Bioconductor package for the association analysis of genomic regions based on permutation tests. *Bioinformatics* 32:289-291. [doi:10.1093/bioinformatics/btv562](https://doi.org/10.1093/bioinformatics/btv562)
 - Rapoport R, Greenberg A, Yakhini Z, Simon I (2024) A cyclic permutation approach to removing spatial dependency between clustered gene ontology terms. *Biology* 13:175. [doi:10.3390/biology13030175](https://doi.org/10.3390/biology13030175)
