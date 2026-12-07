@@ -1,0 +1,28 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo fmt --check
+      - run: cargo clippy --all-targets -- -D warnings
+      - run: cargo test
+      - name: Run the example
+        run: |
+          cargo run --release -- -q examples/clusters.bed -t examples/repeats.bed.gz \
+            -g examples/genome.tsv -o /tmp/cyclos_out --query-label "gene clusters" --target-label LTR
+          test -s /tmp/cyclos_out/stats.tsv
+          test -s /tmp/cyclos_out/ridgeline.png
