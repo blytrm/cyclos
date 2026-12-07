@@ -10,7 +10,7 @@ The null spins the query around each circular chromosome by a random offset and 
 
 Real example from a Hydrophiinae V2R / TE analysis (LTR + LINE across seven snake genomes; one ridge per species):
 
-![Cyclic-null TE enrichment at V2R clusters — all snakes](docs/cyclic_ridgeline_LTR_LINE_allsnakes.png)
+![Cyclic-null TE enrichment at V2R clusters, all snakes](docs/cyclic_ridgeline_LTR_LINE_allsnakes.png)
 
 ## Install
 
